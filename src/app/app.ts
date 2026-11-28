@@ -1,12 +1,26 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+
+interface Tarea {
+  titulo: string;
+  completada: boolean;
+}
 
 @Component({
-  imports: [RouterOutlet],
   selector: 'app-root',
-  styleUrl: './app.css',
+  imports: [FormsModule],
   templateUrl: './app.html',
+  styleUrl: './app.css',
 })
 export class App {
-  protected readonly title = signal('gestor-tareas');
+  tareas: Tarea[] = [
+    { titulo: 'Aprender Git y GitHub', completada: false },
+    { titulo: 'Entregar actividad 4', completada: false },
+  ];
+  nuevoTitulo = '';
+
+  agregarTarea() {
+    this.tareas.push({ titulo: this.nuevoTitulo, completada: false });
+    this.nuevoTitulo = '';
+  }
 }
