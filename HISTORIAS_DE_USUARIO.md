@@ -1,7 +1,5 @@
 \# Historias de usuario - Gestor de tareas (Angular)
 
-
-
 \## HU-1: Agregar tarea con validación
 
 \*\*Como\*\* usuario, \*\*quiero\*\* que el formulario no acepte títulos vacíos, \*\*para\*\* evitar datos incorrectos.
@@ -10,9 +8,7 @@
 
 \- Mantenimiento: \*\*correctivo\*\*
 
-\- Responsable: Integrante 1
-
-
+\- Responsable: Alejandro Martinez
 
 \## HU-2: Marcar tarea como completada
 
@@ -22,7 +18,7 @@
 
 \- Mantenimiento: \*\*perfectivo\*\*
 
-\- Responsable: Integrante 2
+\- Responsable: Luis Moreno
 
 
 
@@ -34,7 +30,7 @@
 
 \- Mantenimiento: \*\*perfectivo\*\*
 
-\- Responsable: Integrante 3
+\- Responsable: Alejandro Martinez
 
 
 
@@ -46,7 +42,7 @@
 
 \- Mantenimiento: \*\*perfectivo\*\*
 
-\- Responsable: Integrante 4
+\- Responsable: Michael Camacho
 
 
 
@@ -58,5 +54,5 @@
 
 \- Mantenimiento: \*\*adaptativo\*\*
 
-\- Responsable: Integrante 1
+\- Responsable: Michael Camacho
 
