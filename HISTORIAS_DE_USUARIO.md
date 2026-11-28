@@ -64,5 +64,3 @@ Como desarrollador, quiero extraer metodos para buscar usuario y libro, para red
 
 &#x20;
 
-
-
