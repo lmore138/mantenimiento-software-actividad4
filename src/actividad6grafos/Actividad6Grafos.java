@@ -106,12 +106,7 @@ public class Actividad6Grafos {
                                 IdUsuario = Integer.parseInt(Entrada.nextLine());
 
                                 boolean Existe = buscarUsuario(Usuarios, IdUsuario) != null;
-                                for (Usuario u : Usuarios) {
-                                    if (u.ID == IdUsuario) {
-                                        Existe = true;
-                                        break;
-                                    }
-                                }
+ 
 
                                 if (IdUsuario <= 0) {
                                     System.out.println("El ID debe ser mayor a cero");
@@ -185,12 +180,7 @@ public class Actividad6Grafos {
                         }
                         Usuario UsuarioEliminar = buscarUsuario(Usuarios, IdEliminarUsuario);
 
-                        for (Usuario u : Usuarios) {
-                            if (u.ID == IdEliminarUsuario) {
-                                UsuarioEliminar = u;
-                                break;
-                            }
-                        }
+ 
                         if (UsuarioEliminar == null) {
                             System.out.println("Ese Usuario no Existe");
                             break;
@@ -228,12 +218,7 @@ public class Actividad6Grafos {
                                 CodigoLibro = Integer.parseInt(Entrada.nextLine());
 
                                 boolean ExisteLibro = buscarLibro(Libros, CodigoLibro) != null;
-                                for (Libro l : Libros) {
-                                    if (l.Codigo == CodigoLibro) {
-                                        ExisteLibro = true;
-                                        break;
-                                    }
-                                }
+ 
                                 if (CodigoLibro <= 0) {
                                     System.out.println("El codigo debe ser positivo");
                                 } else if (ExisteLibro) {
@@ -333,12 +318,7 @@ public class Actividad6Grafos {
 
                         Libro LibroEliminar = buscarLibro(Libros, CodigoEliminarLibro);
 
-                        for (Libro l : Libros) {
-                            if (l.Codigo == CodigoEliminarLibro) {
-                                LibroEliminar = l;
-                                break;
-                            }
-                        }
+ 
                         if (LibroEliminar == null) {
                             System.out.println("Libro no existe!!");
                             break;
@@ -378,12 +358,7 @@ public class Actividad6Grafos {
                             break;
                         }
                         Usuario UsuarioEncontrado = buscarUsuario(Usuarios, IdPrestamo);
-                        for (Usuario u : Usuarios) {
-                            if (u.ID == IdPrestamo) {
-                                UsuarioEncontrado = u;
-                                break;
-                            }
-                        }
+ 
                         if (UsuarioEncontrado == null) {
                             System.out.println("Usuario no existe");
                             break;
@@ -398,12 +373,7 @@ public class Actividad6Grafos {
                         }
                         Libro LibroEncontrado = buscarLibro(Libros, CodigoPrestamo);
 
-                        for (Libro l : Libros) {
-                            if (l.Codigo == CodigoPrestamo) {
-                                LibroEncontrado = l;
-                                break;
-                            }
-                        }
+ 
                         if (LibroEncontrado == null) {
                             System.out.println("Libro No Existe");
                             break;
@@ -445,12 +415,7 @@ public class Actividad6Grafos {
 
                         Usuario UsuarioDevolucion = buscarUsuario(Usuarios, IdDevolucion);
 
-                        for (Usuario u : Usuarios) {
-                            if (u.ID == IdDevolucion) {
-                                UsuarioDevolucion = u;
-                                break;
-                            }
-                        }
+ 
                         if (UsuarioDevolucion == null) {
                             System.out.println("Usuario no existe!!");
                             break;
@@ -465,12 +430,7 @@ public class Actividad6Grafos {
                         }
                         Libro LibroDevolucion = buscarLibro(Libros, CodigoDevolucion);
 
-                        for (Libro l : Libros) {
-                            if (l.Codigo == CodigoDevolucion) {
-                                LibroDevolucion = l;
-                                break;
-                            }
-                        }
+ 
                         if (LibroDevolucion == null) {
                             System.out.println("Libro no existe");
                             break;
