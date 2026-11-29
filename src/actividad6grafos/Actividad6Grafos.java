@@ -332,12 +332,14 @@ public class Actividad6Grafos {
                         System.out.println("Libro eliminado correctamente");
                         System.out.println("Nota: el libro se elimina de la lista y del grafom no se elimina fisicamente del arbol");
                         break;
-                    case 7: // Prestar libro
+                    case 7: // Prestar libro (HU-1 - Luis Moreno)
                         if (Usuarios.isEmpty()) {
                             System.out.println("No hay usuarios a quien prestar");
+                            break;
                         }
                         if (Libros.isEmpty()) {
                             System.out.println("No hay libros registrados");
+                            break;
                         }
                         int IdPrestamo;
                         try {
