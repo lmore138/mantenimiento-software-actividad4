@@ -3,16 +3,6 @@ package actividad6grafos;
 import java.util.*;
 
 public class Actividad6Grafos {
-    static class Usuario {
-        int ID;
-        String Nombre;
-        String Correo;
-        public Usuario(int ID, String Nombre, String Correo) {
-            this.ID = ID;
-            this.Nombre = Nombre;
-            this.Correo = Correo;
-        }
-    }
     
     static class Libro {
 
