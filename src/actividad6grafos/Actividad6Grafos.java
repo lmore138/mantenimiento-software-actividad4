@@ -14,16 +14,7 @@ public class Actividad6Grafos {
         }
     }
     
-    static class NodoLibro {
 
-        Libro Libro;
-        NodoLibro Izquierda;
-        NodoLibro Derecha;
-
-        NodoLibro(Libro Libro) {
-            this.Libro = Libro;
-        }
-    }
 
     static NodoLibro EliminarNodo(NodoLibro Nodo, int Codigo) {
         if (Nodo == null) {
